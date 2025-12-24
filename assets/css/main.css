@@ -1,0 +1,153 @@
+.section {
+    width: 100%;
+    max-width: 428px;
+    min-height: 505px;
+    margin: 0 auto;
+    display: flex;
+    padding-top: 40px;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.section-image-1,
+.section-image-2,
+.section-image-3,
+.section-image-4 {
+    width: 100%;
+    height: 300px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.section-image-1 {
+    background-image: url('/assets/img/section-img.svg');
+}
+
+.section-image-2 {
+    background-image: url('/assets/img/section2-img.svg');
+
+}
+
+.section-image-3 {
+    background-image: url('/assets/img/section3-img.svg');
+}
+
+.section-image-4 {
+    height: 250px;
+    background-image: url('/assets/img/section4-img.svg');
+}
+
+.title,
+.title-2,
+.title-3 {
+    font-family: 'Open Sans';
+    font-weight: 800;
+    color: #222629;
+    margin: 0 25px;
+    padding-bottom: 10px;
+    line-height: 1.2;
+}
+
+.title-4 {
+    font-family: 'Luckiest Guy';
+    margin: 0 25px;
+    padding-bottom: 10px;
+}
+
+.text {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0 25px 30px;
+    line-height: 1.5;
+}
+
+.section-2,
+.section-4 {
+    width: 100%;
+    max-width: 428px;
+    min-height: 505px;
+    margin: 0 auto;
+    padding: 40px 0 10px;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    padding-top: 40px;
+}
+
+footer {
+    width: 100%;
+    max-width: 428px;
+    min-height: 140px;
+    margin: 0 auto;
+    background-color: #23272A;
+}
+
+.footer-img {
+    width: 100%;
+    height: 90px;
+    background-image: url('/assets/img/footer-img.svg');
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 160px auto;
+}
+
+@media screen and (min-width: 768px) {
+
+
+    .section {
+        min-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .section-1 {
+        flex-direction: row;
+    }
+
+    .section-2 {
+        flex-direction: row-reverse;
+    }
+
+    .section-3 {
+        flex-direction: row;
+    }
+
+
+    .section-content {
+        max-width: 700px;
+        text-align: left;
+    }
+
+    .section-content-4 {
+        max-width: 700px;
+        text-align: center;
+    }
+
+    .section-image {
+        max-width: 607px;
+    }
+
+    .title,
+    .title-2,
+    .title-3 {
+        max-width: 348px;
+        font-size: 17px;
+    }
+
+    .text {
+        max-width: 348px;
+    }
+
+    .text-4 {
+        font-family: 'Open Sans';
+        max-width: 802px;
+        font-size: 17px;
+    }
+
+    footer {
+        max-width: 100%;
+    }
+
+
+}
